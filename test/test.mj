@@ -1,0 +1,30 @@
+program prog
+
+const int pi = 3, f=41, c = 8;
+char x[],z[];
+int i[],b[];
+bool p;
+set s1,s2,s3;
+{
+    bool met(int a[], bool b)int x,y;{
+    	print(pi+f,4);
+    	read(p);
+    	s1=s2 union s3;
+    	p=true;
+    	return p;
+    }
+    
+    void main() int x; bool y;{
+		if(i!=b) {
+		}else{}
+		do{
+			x=i[1];
+		}while();
+		if(x>0 && p || i[0]!=50)
+			p=false;
+		met(b,p);
+		add(s1,i[1]);
+		y=met(b,p);
+    }
+    
+}

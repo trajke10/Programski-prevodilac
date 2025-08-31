@@ -1,0 +1,19 @@
+program Trajke
+
+const int pi=3;
+int z;
+const char c='c';
+char y[];
+{
+	
+
+
+	void main() char o;bool b;int a;set s1;set s2;set s3;int niz[];{
+		a=4;
+		z=7;
+		niz=new int[2];
+		niz[0]=a@z;
+		print(niz[0]);
+	}
+
+}	
